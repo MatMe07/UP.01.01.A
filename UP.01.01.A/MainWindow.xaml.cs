@@ -20,9 +20,14 @@ namespace UP._01._01.A
     /// </summary>
     public partial class MainWindow : Window
     {
-        public MainWindow()
+        private void Frame_Navigated(object sender, NavigationEventArgs e)
         {
-            InitializeComponent();
+
+            txtUserName.Visibility = UserData.IsAuth ? Visibility.Visible : Visibility.Collapsed;
+
+            txtUserName.Text = UserData.User?.FIO ?? "";
+
         }
+
     }
 }

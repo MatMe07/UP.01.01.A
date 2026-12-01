@@ -8,7 +8,7 @@ namespace UP._01._01.A
 {
     public class Core
     {
-        public static PunktVidachiEntities context = new PunktVidachiEntities();
+        public static ObuviEntities context = new ObuviEntities();
 
     }
 }
