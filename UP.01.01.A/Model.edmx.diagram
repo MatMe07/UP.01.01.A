@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6911e4ff01da4162ad693de0954d6cd8" Name="Diagram1">
+        <EntityTypeShape EntityType="ObuviModel.Manufacture" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.Order" Width="1.5" PointX="3" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.OrderProduct" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.OrderStatu" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.ProductCategory" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.PunktVidachi" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.Role" Width="1.5" PointX="1.5" PointY="18.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.Suplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuviModel.User" Width="1.5" PointX="0.75" PointY="14.5" IsExpanded="true" />
+        <AssociationConnector Association="ObuviModel.FK_Product_Manufactures" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Order_OrderStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Order_PunktVidachi" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Order_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_OrderProduct_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Product_ProductCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Product_Supliers" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuviModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
